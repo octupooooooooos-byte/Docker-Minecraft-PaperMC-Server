@@ -1,0 +1,28 @@
+docker run --rm -it --net=host -e SECRET_KEY=ffd9a8a20b3c2bd00493a80dbda02bbad414fc936cbd07f1119f2584c8950442 ghcr.io/playit-cloud/playit-agent:1.0
+
+docker start mcserver
+mcserver
+@Aaryan-Umar ➜ /workspaces/Docker-Minecraft-PaperMC-Server (latest) $ docker logs -f mcserver
+
+sudo /usr/bin/playitd
+
+playit
+
+------------------------------------------------------------------------
+
+
+Put all these in different terminals, except where noted, in this order.
+
+docker start mcserver
+
+sudo /usr/bin/playitd
+
+
+IN ONE TERMINAL: 
+newgrp playit
+playit
+
+
+if you want logs:
+
+docker logs -f mcserver
